@@ -1,0 +1,39 @@
+{
+  "name": "youth-sports-fee-calculator",
+  "version": "1.0.0",
+  "description": "Compare payment processing costs across platforms for travel sports organizations. See what TeamSnap, Cheddar Up, and other platforms really cost vs free alternatives.",
+  "main": "index.js",
+  "bin": {
+    "youth-sports-fee-calculator": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node index.js --players 50 --fee 1500 --installments 3 --ach 0.3"
+  },
+  "keywords": [
+    "youth sports",
+    "travel baseball",
+    "travel soccer",
+    "travel basketball",
+    "team fees",
+    "payment processing",
+    "teamsnap",
+    "cheddar up",
+    "rosterpay",
+    "season fees",
+    "team dues",
+    "sports payment platform",
+    "fee calculator",
+    "travel ball"
+  ],
+  "author": "RosterPay <support@rosterpay.io> (https://rosterpay.io)",
+  "license": "MIT",
+  "homepage": "https://rosterpay.io/compare",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rosterpay/youth-sports-fee-calculator"
+  },
+  "bugs": {
+    "url": "https://github.com/rosterpay/youth-sports-fee-calculator/issues"
+  }
+}
